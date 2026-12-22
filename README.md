@@ -48,12 +48,3 @@ Power BI Desktop, Power Query, DAX
 - The 1970 figure covers Peninsular Malaysia only. Sabah and Sarawak are included from 1976.
 - Poverty figures from 2019 use a revised poverty line, so the rise between 2016 and 2019 is largely due to the change in method.
 
-## How to open
-
-1. Download this repository.
-2. Open `malaysia-poverty-dashboard.pbix` in Power BI Desktop.
-3. To refresh the data, go to **Transform data > Data source settings** and point each source to the `data` folder.
-
-## Team
-
-- Abdullah Azam bin Ishak
